@@ -13,10 +13,10 @@
 ## دانلود افزونه فرم ساز آسان
 
 برای دانلود نسخه رایگان با آخرین بروز رسانی افزونه وردپرس فرم ساز آسان از طریق لینک های زیر اقدام کنید.
+
 [دانلود فرم ساز آسان از وردپرس](https://fa.wordpress.org/plugins/easy-form-builder/) 
 
 [دانلود فرم ساز آسان از گیت هاب](https://github.com/hassantafreshi/easy-form-builder/archive/refs/heads/v2.zip) 
-
 
 ## روش نصب فرم ساز آسان
 
