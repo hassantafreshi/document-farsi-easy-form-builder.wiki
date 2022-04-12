@@ -1,1 +1,0 @@
-[Easy Form Builder documentation (En)](https://github.com/hassantafreshi/easy-form-builder/wiki)
